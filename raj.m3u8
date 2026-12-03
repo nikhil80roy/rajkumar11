@@ -702,8 +702,8 @@ http://27.124.71.27/Sun_Bangla/index.m3u8
 http://103.102.27.173:84/SUN-BANGLA-HD/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/4dWKPtHh/images.jpg"group-title="Indian Bangla" group-title="",Colours Bangla HD
 https://media.amarnet.net/COLORS_BANGLA_HD/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/4dWKPtHh/images.jpg"group-title="Indian Bangla" group-title="",Colours Bangla HD Backup 5
-
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/XYWZPPsj/images.jpg"group-title="Indian Bangla" group-title="",SANANDA TV
+http://27.124.71.27/Zee_Bangla/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/4dWKPtHh/images.jpg"group-title="Indian Bangla" group-title="",Colours Bangla Backup
 https://iptvcable.netlify.app/Altogether-007/Kolkata/ColorsBanglaHD.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/4dWKPtHh/images.jpg"group-title="Indian Bangla" group-title="",Colours Bangla Backup 4
@@ -1330,18 +1330,18 @@ https://tinyurl.com/w7y87dy4
 http://51.79.251.252:8080/asports/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/CMHT7x40/images.jpg"group-title="Sport Update",A SPORTS HD Backup fast 2
-http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/17.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/7hNFZKZB/images.jpg"group-title="Sport Update",United 8 Sport 2 HD 
-http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/35.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/7hNFZKZB/images.jpg"group-title="Sport Update",United 8 Sport 1 HD 
 https://tinyurl.com/3d63spsc
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/12/Ten_Sports_Logo.png"group-title="Sport Update",Ten Sports
 https://live.incableinternet.com/ten-sports/master.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/12/Ten_Sports_Logo.png"group-title="Sport Update",Ten Sports Backup
-http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/19.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/12/Ten_Sports_Logo.png"group-title="Sport Update",Ten Sports Backup 3
 
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/12/Ten_Sports_Logo.png"group-title="Sport Update",Ten Sports Backup 3
+https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/98.ts
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/12/Ten_Sports_Logo.png"group-title="Sport Update",Ten Sports Backup 4
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/rsRW2yVD/images.jpg"group-title="Documentary",Travel XP HD
