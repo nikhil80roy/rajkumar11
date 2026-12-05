@@ -1229,6 +1229,8 @@ http://103.185.24.134:3001/NICK/index.m3u8
 http://198.195.239.50:8095/NICK/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/mDcdnPHs/images.jpg"group-title="Carton" group-title="",Nick bangla Backup 6
 https://tvsen7.aynaott.com/nicklodean/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/mDcdnPHs/images.jpg"group-title="Carton" group-title="",Nick bangla Backup 7
+https://tinyurl.com/yjwhpb3j
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/25cFmYfh/download.png"group-title="Carton" group-title="",Shiva
 https://183.giatvcdn.com/giatvplayout7/giatv-212277/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/wTYWWTxG/images.jpg"group-title="Carton" group-title="",Sonic Backup 3
@@ -1314,7 +1316,8 @@ https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/h
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/e0/Willow_Cricket_2023.svg/revision/latest?cb=20240926221831"group-title="Sport Update",Willow Sport
 https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV720p.m3u8
-
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/e0/Willow_Cricket_2023.svg/revision/latest?cb=20240926221831"group-title="Sport Update",Willow Sport 4
+https://tinyurl.com/4j4dw7pa
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/e0/Willow_Cricket_2023.svg/revision/latest?cb=20240926221831"group-title="Sport Update",Willow Sport
 https://tvsen7.aynaott.com/rEBp38Ax/tracks-v1a1/mono.ts.m3u8
 
