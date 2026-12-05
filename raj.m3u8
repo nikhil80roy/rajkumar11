@@ -1229,16 +1229,16 @@ http://103.185.24.134:3001/NICK/index.m3u8
 http://198.195.239.50:8095/NICK/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/mDcdnPHs/images.jpg"group-title="Carton" group-title="",Nick bangla Backup 6
 https://tvsen7.aynaott.com/nicklodean/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/mDcdnPHs/images.jpg"group-title="Carton" group-title="",Nick bangla Backup 7
-
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/25cFmYfh/download.png"group-title="Carton" group-title="",Shiva
+https://183.giatvcdn.com/giatvplayout7/giatv-212277/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/wTYWWTxG/images.jpg"group-title="Carton" group-title="",Sonic Backup 3
 http://103.185.24.134:3001/SONIC/index.m3u8
 #EXTINF:-1 tvg-logo="https://d229kpbsb5jevy.cloudfront.net/st-ak/yupptv/og_image/wow_kidz_hindi.jpg"group-title="Carton" group-title="",WOW WID
 https://yuppparoriglin.akamaized.net/181224/smil:wowkidzhindi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/db/Motu-patlu-cover.jpg/revision/latest?cb=20180703174511"group-title="Carton" group-title="",Motu Patlu
-https://live20.bozztv.com/giatvplayout7/giatv-209622/tracks-v1a1/mono.ts.m3u8
+https://183.giatvcdn.com/giatvplayout7/giatv-212241/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgjpnQz16rrhxIYlsttjetqvt0MynhaxY6z5X4ohR0wg&s=10"group-title="Carton" group-title="",Gopal Bar
-https://live20.bozztv.com/giatvplayout7/giatv-209611/tracks-v1a1/mono.ts.m3u8
+https://183.giatvcdn.com/giatvplayout7/giatv-212178/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://img.remit.ee/en/preview/BQACAgUAAyEGAASHRsPbAAEXr85qYKU93ZzxoJnzLT_hQKmOFMOflQACjSkAAtJdCFd-WyunEQABzBw9BA.jpg"group-title="Carton" group-title="",THQ
 https://mumt05.tangotv.in/87NeALx2THEQ/index.m3u8
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/edfaebe9084c7a7c494b0e61a48aad39.png"group-title="Carton" group-title="",ZB Cartoon
