@@ -217,7 +217,7 @@ http://103.102.27.173:84/Nexus-TV/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/brB6Xyc6/images.jpg"group-title="Bangla BD" group-title="",Nexus Backup 3
 https://media.hmair.xyz/api/play/Nexus%20TV.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/TPtrW02j/images.png"group-title="Bangla BD" group-title="",T Sports FHD
-http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=dsgdfgsdfgasf
+https://tinyurl.com/z84x2nt3
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/TPtrW02j/images.png"group-title="Bangla BD" group-title="",T Sports FHD Backup
 http://103.16.24.4:8083/14.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/TPtrW02j/images.png"group-title="Bangla BD" group-title="",T Sports FHD Backup 5
@@ -235,7 +235,7 @@ https://media.amarnet.net/tspors/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/TPtrW02j/images.png"group-title="Bangla BD" group-title="",T Sports Backup
 https://tvsen5.aynaott.com/TnMn5kZz8aLmjklkk/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/TPtrW02j/images.png"group-title="Bangla BD" group-title="",T Sports Backup Super fast
-http://tv.iptv24bd.live:8080/t-sports/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/TPtrW02j/images.png"group-title="Bangla BD" group-title="",T Sports Backup Super
 http://116.204.149.16/T_SportsFHD/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/BZKKq4FP/images.jpg"group-title="Bangla BD" group-title="",Channel 52
@@ -1348,6 +1348,8 @@ https://tinyurl.com/mptxxk3h
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/CMHT7x40/images.jpg"group-title="Sport Update",A SPORTS HD
 https://media.amarnet.net/ASportsHD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/CMHT7x40/images.jpg"group-title="Sport Update",A SPORTS HD Backup 4
+https://tvsen7.aynaott.com/asports-bkp/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/CMHT7x40/images.jpg"group-title="Sport Update",A SPORTS HD Backup
 https://tinyurl.com/w7y87dy4
