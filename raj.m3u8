@@ -17,7 +17,7 @@ https://tvsen6.aynaott.com/TjGR1GcxKetHNVcMVxbq/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Dw7scVXs/images.jpg"group-title="Bangla BD" group-title="",Mohona TV HD
 https://tvsen6.aynaott.com/AkyX5dunzju4cpo26dr7/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Dw7scVXs/images.jpg"group-title="Bangla BD" group-title="",Mohona TV Backup
-
+https://drk6xq0vhn.gpcdn.net/hls/mohona_tv_720/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Dw7scVXs/images.jpg"group-title="Bangla BD" group-title="",Mohona TV Backup 3
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Dw7scVXs/images.jpg"group-title="Bangla BD" group-title="",Mohona TV Backup 4
@@ -29,7 +29,7 @@ https://3d46w.doyeltv.com/memfs/aa3aa6f7-ec12-41a2-8183-a891e157bbf8.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/2jvZRjdY/images.png"group-title="Bangla BD" group-title="",News 21 HD
 http://103.190.133.68:1935/news21live/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/3xwNR3Gk/images.png"group-title="Bangla BD" group-title="",My TV HD
-
+https://tvsen6.aynaott.com/XMpHxfjhxdhxjh/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/3xwNR3Gk/images.png"group-title="Bangla BD" group-title="",My TV HD Backup 4
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/3xwNR3Gk/images.png"group-title="Bangla BD" group-title="",My TV HD Backup 3
@@ -117,7 +117,7 @@ http://tv.iptv24bd.live:8081/NTVHD/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/gc7rL5VY/images.png"group-title="Bangla BD" group-title="",Ekhon TV
 https://stream.ottplus.live/live/ekhon_tv_abr/live/ekhon_tv_hd_720/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/gc7rL5VY/images.png"group-title="Bangla BD" group-title="",Ekhon Backup 5
-
+https://tvsen6.aynaott.com/fbgZdfyjudjdj/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/gc7rL5VY/images.png"group-title="Bangla BD" group-title="",Ekhon Backup 4
 http://103.102.27.173:84/Ekhon-TV/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/gc7rL5VY/images.png"group-title="Bangla BD" group-title="",Ekhon Backup TV
@@ -1424,6 +1424,8 @@ http://live.balajibroadband.com:3500/live/250.m3u8
 https://streams.tangotv.in/MUSICINDIA/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/vBJT9ryQ/images.jpg"group-title="Music Channel"group-title="",Music India 5
 http://103.102.27.173:84/Music-India/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/vBJT9ryQ/images.jpg"group-title="Music Channel"group-title="",Music India Backup 5
+http://103.175.73.12:8080/live/158/158_0.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/g0wGDxNt/images.png"group-title="Music Channel" group-title="",Zoom Music
 https://d2esfk1pb9cdob.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/g0wGDxNt/images.png"group-title="Music Channel" group-title="",Zoom Music Backup
