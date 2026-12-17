@@ -65,7 +65,7 @@ https://box.bbaria.net/DurontoTV/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/LhKG6Qj8/images.jpg"group-title="Bangla BD" group-title="",Duronto TV HD Backup
 http://103.114.11.37:8081/Duronto/index.m3u8?token=sbox
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/gjPqFxnT/images.png"group-title="Bangla BD" group-title="",Ekushey TV HD
-
+https://ekusheyserver.com/etvlivesn.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/gjPqFxnT/images.png"group-title="Bangla BD" group-title="",Ekushey TV Backup
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/kXgTMx5M/images.png"group-title="Bangla BD" group-title="",NAN TV HD
@@ -80,6 +80,8 @@ https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/nL4hSMfb/images.jpg"group-title="Bangla BD" group-title="",NTV HD
 https://playztv-apps.pages.dev/ntv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/nL4hSMfb/images.jpg"group-title="Bangla BD" group-title="",NTV HD Backup
+https://media.amarnet.net/NTV/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/g0MMdbyw/images.jpg"group-title="Bangla BD" group-title="",Green TV HD
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/greentv.stream/live-orgin/greentv.stream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/g0MMdbyw/images.jpg"group-title="Bangla BD" group-title="",Green TV HD Backup
