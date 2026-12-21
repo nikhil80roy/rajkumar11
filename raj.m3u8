@@ -957,11 +957,11 @@ https://vg-pitaaratvlive.akamaized.net/v1/master/611d79b11b77e2f571934fd80ca1413
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/0y1DMHq5/images.jpg"group-title="Hindi channel" group-title="",Sony Entertainment
 http://premiumtvs.space/live/YqXTywueEV/damp2purchase/9885.ts
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/WpSLvDWc/images.jpg"group-title="Hindi channel" group-title="",Star Plus HD
-https://media.amarnet.net/StarPlusHD/index.m3u8
+https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/WpSLvDWc/images.jpg"group-title="Hindi channel" group-title="",Star Plus HD Backup
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/WpSLvDWc/images.jpg"group-title="Hindi channel" group-title="",Star Plus HD Backup 3
-http://103.114.11.37:8081/Star-Plus-HD/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/0y1DMHq5/images.jpg"group-title="Hindi channel" group-title="",Sony Televison HD Backup
 http://38.96.178.205/SONYHD/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/0y1DMHq5/images.jpg"group-title="Hindi channel" group-title="",Sony Televison HD Backup 2
