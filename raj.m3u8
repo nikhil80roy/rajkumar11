@@ -188,6 +188,8 @@ https://tvsen6.aynaott.com/serrhsrhnhnmm5LsyD4t/index.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/bangla_tv_hd.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/nh0kvp0M/images.png"group-title="Bangla BD" group-title="",Bijoy TV
 https://tvsen6.aynaott.com/N8XfbsdhsdhAD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/nh0kvp0M/images.png"group-title="Bangla BD" group-title="",Bijoy TV Backup
+https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/J7Z5pbPX/images.jpg"group-title="Bangla BD" group-title="",Channel 24 Backup 8
 https://media.amarnet.net/Channel_24/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/J7Z5pbPX/images.jpg"group-title="Bangla BD" group-title="",Channel 24 Backup 9
@@ -1289,9 +1291,9 @@ https://cdn.pishow.tv/ott/live/1293/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Y9hLQ2md/images.png"group-title="Music Channel"group-title="",Songeet Bhojpuri Backup
 https://mumt01.tangotv.in/O5aw8Zn3SANGEETBHOJPURI/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/qMrYP9gn/Screenshot-2026-07-16-100700.jpg"group-title="Music Channel"group-title="",Dewana song HD
-https://live20.bozztv.com/giatvplayout7/giatv-209592/tracks-v1a1/mono.ts.m3u8
+http://183.giatvcdn.com/giatvplayout7/giatv-209592/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/qMrYP9gn/Screenshot-2026-07-16-100700.jpg"group-title="Music Channel"group-title="",Dewana song Backup
-https://live20.bozztv.com/giatvplayout7/giatv-209592/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScXlZxYUbsmGZHQvxOtsVe7o63AbZEKbXvQ3y7IZsCfQ&s=10"group-title="Music Channel"group-title="",ZB Music
 https://server.zillarbarta.com/zbmusic/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/zffJ09c7/Screenshot-2026-07-09-162324.png"group-title="Music Channel"group-title="",Hindi Hit song HD
@@ -1309,9 +1311,9 @@ https://mumbai-edge.smartplaytv.in/B4uMusic/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/MpQBFpPj/images.jpg"group-title="Music Channel"group-title="",B4U Music Backup
 https://drk6xq0vhn.gpcdn.net/live/b4u_music_abr/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/MpQBFpPj/images.jpg"group-title="Music Channel"group-title="",B4U Music Backup 3
-https://amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv/b4um001/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/MpQBFpPj/images.jpg"group-title="Music Channel"group-title="",B4U Music Backup 4
-https://amg00877-b4unew-amg00877c3-xiaomi-in-5474.playouts.now.amagi.tv/720p/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/MpQBFpPj/images.jpg"group-title="Music Channel"group-title="",B4U Music Backup 5
 https://media.amarnet.net/B4U/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/W4hpFkdc/images.jpg"group-title="Music Channel"group-title="",8XM Music
