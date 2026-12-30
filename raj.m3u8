@@ -38,6 +38,8 @@ https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxI
 https://ranacable.duckdns.org/Bprimebangla/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/YSWpG0Cx/images.jpg"group-title="Bangla BD" group-title="",ATN Bangla Backup
 https://tvsen5.aynaott.com/xftyxmxymnmAF/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/YSWpG0Cx/images.jpg"group-title="Bangla BD" group-title="",ATN Bangla Backup HD
+https://tvsen3.aynaott.com/P3y2URgG7LDe/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/YSWpG0Cx/images.jpg"group-title="Bangla BD" group-title="",ATN News
 http://dvltv.cc:80/play/AT-ruBmlFcRuXP66cWyYYEJ9H3J5R5Dd64kaHJLYRRw/ts
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/YSWpG0Cx/images.jpg"group-title="Bangla BD" group-title="",ATN News super fast
@@ -54,6 +56,8 @@ https://nkafmbewiff.gpcdn.net/tile_5/master.m3u8
 https://tvsen6.aynaott.com/FNHpYdAfsdrhgAdfsw/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/sgCKd0Zz/images.png"group-title="Bangla BD" group-title="",Bangla Vision HD
 https://tvsen5.aynaott.com/tgUzrtunAFgdFb/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/sgCKd0Zz/images.png"group-title="Bangla BD" group-title="",Bangla Vision HD 2
+https://tvsen3.aynaott.com/tgUzpPc9r6xw/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/sgCKd0Zz/images.png"group-title="Bangla BD" group-title="",Bangla Vision Backup
 https://drk6xq0vhn.gpcdn.net/hls/bangla_vision_720/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Bn3ycvpL/images.jpg"group-title="Bangla BD" group-title="",Enter TV HD BD
