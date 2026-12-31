@@ -18,8 +18,8 @@ https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgn/index.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/mohona_tv_720/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Dw7scVXs/images.jpg"group-title="Bangla BD" group-title="",Mohona TV HD Backup 2
 https://tvsen6.aynaott.com/tnuxfnunffynyunudn/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/Dw7scVXs/images.jpg"group-title="Bangla BD" group-title="",Mohona TV Backup 3
-
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Dw7scVXs/images.jpg"group-title="Bangla BD" group-title="",Galaxy TV
+https://play-gencdn.easypecker.com/gencdn/glaxytv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/kXVsWkLD/images.png"group-title="Bangla BD" group-title="",SRKTV
 https://srkapp.ncare.live/flixhls/flixsrktv.stream/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Mp27VX7T/images.jpg"group-title="Bangla BD" group-title="",Doyel TV
@@ -1185,13 +1185,13 @@ https://tvsen3.aynaott.com/Sports1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/mZM3WDXm/images.jpg"group-title="Sport Update",Cricbuzz Sports Backup
 https://tinyurl.com/mw6ubaut
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/mZM3WDXm/images.jpg"group-title="Sport Update",Cricbuzz Sports Backup
-
+https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/FOX501HD.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/mZM3WDXm/images.jpg"group-title="Sport Update",Cricbuzz Sports
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/CMHT7x40/images.jpg"group-title="Sport Update",A SPORTS HD
 https://media.amarnet.net/ASportsHD/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/CMHT7x40/images.jpg"group-title="Sport Update",A SPORTS HD Backup 4
-
+https://streammedia.sandbrix.live/sandbrix/8c69a8e2c905f7cbcbcc/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/CMHT7x40/images.jpg"group-title="Sport Update",A SPORTS HD Backup
 https://live.msnetworks.net/a-sports/720p.m3u8
@@ -1293,6 +1293,8 @@ https://drk6xq0vhn.gpcdn.net/hls/zing_r2wp8mv4kq1yt6m.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/QtWHY4xC/images.jpg"group-title="Music Channel"group-title="",Zing Backup 2
 http://107.167.16.138/zing/index.m3u8?token=test
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/QtWHY4xC/images.jpg"group-title="Music Channel"group-title="",Zing Backup 3
+https://drk6xq0vhn.gpcdn.net/hls/zing_r2wp8mv4kq1yt6m.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/QtWHY4xC/images.jpg"group-title="Music Channel"group-title="",Zing Backup HD
 https://drk6xq0vhn.gpcdn.net/hls/zing_r2wp8mv4kq1yt6m.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/5c/Epic_On.png/revision/latest?cb=20200120180337"group-title="Music Channel"group-title="",EPC Music
 https://mumt04.tangotv.in/m18aqlK4EPICMUSIC/index.m3u8
