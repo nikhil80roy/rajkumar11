@@ -303,6 +303,8 @@ https://app.ncare.live/live-orgin/channels.stream/playlist.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/channel_s_hd_720/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/q78934w4/images.png"group-title="Bangla BD" group-title="",Rajdhani TV HD
 http://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/q78934w4/images.png"group-title="Bangla BD" group-title="",Rajdhani TV HD Backup
+https://drk6xq0vhn.gpcdn.net/hls/rajdhani_tv.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/m2Mz80KD/images.jpg"group-title="Bangla BD" group-title="",Channel S Backup HD
 https://drk6xq0vhn.gpcdn.net/hls/channel_s_hd_720/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/J0z7H3nX/images.jpg"group-title="Bangla BD" group-title="",RTV
@@ -1102,8 +1104,8 @@ https://cc-czbq30x55knit.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da6
 https://drk6xq0vhn.gpcdn.net/hls/discovery_hd.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/XN1QMX8C/images.png"group-title="Documentary",Discovery Backup
 https://media.amarnet.net/DISCOVERY_HD/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/XN1QMX8C/images.png"group-title="Documentary",Discovery Backup 4
-http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/63.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/tJHRRBt1/images.jpg.png"group-title="Documentary",Wild Planet
+https://d1h8whhtg5u7om.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3u3ceovu5thv6/WildPlanet_GB.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/XN1QMX8C/images.png"group-title="Documentary",Discovery HD
 https://wildearth-plex.amagi.tv/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Dz3xCDcj/images.jpg"group-title="Documentary",Love Nature
